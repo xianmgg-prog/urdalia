@@ -218,6 +218,26 @@
     $("#copiar-correo").addEventListener("click", function () { copiar($("#correo").textContent, $(".correo .estado")); });
   }
 
+  // Formación: el reto de las facturas y la petición del taller
+  var reto = $("#reto");
+  if (reto) {
+    reto.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var m = $$("input", reto).map(function (i) { return i.checked; }), suma = m[1], doble = m[0] || m[3], r;
+      if (!m.some(Boolean)) r = "Marca al menos una factura.";
+      else if (suma && doble && !m[2]) r = "Las has encontrado. En la L-38, 250 + 52,50 son 302,50 €, no 320,50 €. Y la F-210 está repetida: se paga una sola vez.";
+      else if (m[2]) r = "La T-14 está bien: 80 + 16,80 son 96,80 €. Desmárcala y vuelve a mirar.";
+      else if (suma) r = "Bien visto: en la L-38 la suma está mal. Queda otro fallo, y no es de cuentas.";
+      else r = "Bien visto: la F-210 está repetida. Queda otro fallo: repasa las sumas.";
+      $("#reto-res").textContent = r;
+    });
+    reto.addEventListener("change", function () { $("#reto-res").textContent = ""; });
+    $("#pedir-formacion").addEventListener("click", function () {
+      $("#f-tarea").value = "Nos interesa la formación en IA para el equipo. Somos unas … personas y trabajamos en …";
+      $("#f-veces").value = "";
+    });
+  }
+
   // Contacto: prepara un correo, no envía nada por su cuenta
   var form = $("#formulario");
   if (form) {
@@ -228,8 +248,10 @@
       $("#f-error").textContent = tarea ? "" : "Escribe qué tarea se repite, aunque sea en pocas palabras.";
       t.setAttribute("aria-invalid", String(!tarea));
       if (!tarea) { t.focus(); return; }
-      cuerpo = "Hola:\n\nLa tarea que más se repite: " + tarea +
-        "\nVeces por semana: " + ($("#f-veces").value.trim() || "no lo sé") +
+      var curso = /^nos interesa la formación/i.test(tarea), veces = $("#f-veces").value.trim();
+      asunto = curso ? "Formación en IA para el equipo" : "Mi tarea más repetida";
+      cuerpo = "Hola:\n\n" + (curso ? "" : "La tarea que más se repite: ") + tarea +
+        (curso && !veces ? "" : "\nVeces por semana: " + (veces || "no lo sé")) +
         "\nPodéis contestarme en: " + ($("#f-contacto").value.trim() || "este mismo correo") + "\n";
       $("#gmail").href = "https://mail.google.com/mail/?view=cm&fs=1&to=" + CORREO + "&su=" + encodeURIComponent(asunto) + "&body=" + encodeURIComponent(cuerpo);
       $("#salida").hidden = false;

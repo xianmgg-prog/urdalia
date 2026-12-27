@@ -25,8 +25,8 @@
     <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav id="menu" class="menu" aria-label="Principal">
       <a href="#prueba">Pruébalo</a>
-      <a href="#calcula">Calcula</a>
       <a href="#servicios">Servicios</a>
+      <a href="#formacion">Formación</a>
       <a href="newsletter.html">Newsletter</a>
       <a href="#dudas">Dudas</a>
       <a class="boton" href="#contacto">Contacta con nosotros</a>
@@ -230,6 +230,47 @@
   </div>
 </section>
 
+<section class="noche" id="formacion" data-etapa="3">
+  <div class="ancho">
+    <h2>Formación en IA para tu equipo</h2>
+    <p class="entrada">Un taller práctico de tres horas para usar la IA en el trabajo de cada día y darse cuenta de cuándo se equivoca.</p>
+    <div class="taller">
+      <form class="papel" id="reto">
+        <h3>¿Pillas lo que se le ha escapado?</h3>
+        <p class="reto-ia">Respuesta de la IA: «He revisado las cuatro facturas. Todas son correctas».</p>
+        <p>No es verdad. Marca las que no pasarías.</p>
+        <div class="facturas">
+          <label class="factura"><input type="checkbox" value="0"><span class="factura-hoja"><b>F-210, Papelería</b><span>Base <i>100,00 €</i></span><span>IVA&nbsp;21&nbsp;% <i>21,00 €</i></span><span class="factura-total">Total <i>121,00 €</i></span></span></label>
+          <label class="factura"><input type="checkbox" value="1"><span class="factura-hoja"><b>L-38, Limpiezas</b><span>Base <i>250,00 €</i></span><span>IVA&nbsp;21&nbsp;% <i>52,50 €</i></span><span class="factura-total">Total <i>320,50 €</i></span></span></label>
+          <label class="factura"><input type="checkbox" value="2"><span class="factura-hoja"><b>T-14, Taller</b><span>Base <i>80,00 €</i></span><span>IVA&nbsp;21&nbsp;% <i>16,80 €</i></span><span class="factura-total">Total <i>96,80 €</i></span></span></label>
+          <label class="factura"><input type="checkbox" value="3"><span class="factura-hoja"><b>F-210, Papelería</b><span>Base <i>100,00 €</i></span><span>IVA&nbsp;21&nbsp;% <i>21,00 €</i></span><span class="factura-total">Total <i>121,00 €</i></span></span></label>
+        </div>
+        <button type="submit" class="boton oscuro">Comprobar</button>
+        <p id="reto-res" role="status"></p>
+        <p class="letra-pequena">Ejemplo inventado. En el taller se practica así, también con datos inventados.</p>
+      </form>
+      <div>
+        <h3>Las tres horas</h3>
+        <ol class="programa">
+          <li style="--m:30"><b>30 min</b><span>Qué hace bien la IA, qué hace mal y qué datos no se le dan</span></li>
+          <li style="--m:50"><b>50 min</b><span>Facturas: pasarlas a una tabla y encontrar los errores</span></li>
+          <li style="--m:15"><b>15 min</b><span>Descanso</span></li>
+          <li style="--m:35"><b>35 min</b><span>Correos: responder sin inventar plazos ni importes</span></li>
+          <li style="--m:30"><b>30 min</b><span>Consultas: comprobar la respuesta en la fuente oficial</span></li>
+          <li style="--m:20"><b>20 min</b><span>Elegir vuestra primera tarea y acordar las normas de uso</span></li>
+        </ol>
+        <h3>Lo que os queda</h3>
+        <ul class="lista">
+          <li>Un cuaderno con los ejercicios y las instrucciones para copiar</li>
+          <li>Una hoja de normas de uso de la IA para adaptar</li>
+          <li>Una tarea elegida para empezar y quién la revisará</li>
+        </ul>
+      </div>
+    </div>
+    <p class="acciones taller-pie"><a class="boton" href="#contacto" id="pedir-formacion">Pedir la formación</a> <span>En vuestra oficina, en la provincia de Ourense. Hasta 12 personas por sesión, sin saber de informática.</span></p>
+  </div>
+</section>
+
 <section class="cielo" id="metodo" data-etapa="3">
   <div class="ancho">
     <h2>Empezamos por una sola tarea</h2>
@@ -312,7 +353,7 @@
       <p><a href="https://www.instagram.com/urdalia_consultoria/" target="_blank" rel="noopener">También en Instagram, @urdalia_consultoria</a></p>
     </div>
     <form class="papel formulario" id="formulario" novalidate>
-      <label for="f-tarea">¿Qué tarea se repite?</label>
+      <label for="f-tarea">¿Qué tarea se repite o qué necesitas?</label>
       <textarea id="f-tarea" rows="3" required aria-describedby="f-error"></textarea>
       <p class="error" id="f-error" role="alert"></p>
       <label for="f-veces">¿Cuántas veces por semana?</label>

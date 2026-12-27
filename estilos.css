@@ -311,3 +311,31 @@ main section.escena{padding:0;position:relative}
 .calma .ejemplo{transition:none}
 @media (max-width:900px){.ejemplos-sector{grid-template-columns:minmax(0,1fr)}.ejemplo:nth-child(n){transform:none}.muestras{gap:1.25rem}}
 @media (max-width:560px){.muestras{grid-template-columns:1fr 1fr}}
+
+/* Formación */
+.taller{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,5vw,4rem);margin-top:2.5rem;align-items:start}
+.taller h3{font-size:1.5rem}
+.reto-ia{background:var(--cielo);padding:.8rem 1rem;margin:1rem 0;font-weight:600}
+.facturas{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.25rem 0}
+.factura{position:relative;cursor:pointer}
+.factura input{position:absolute;opacity:0}
+.factura-hoja{display:block;background:#fff;border:2px solid var(--raya);padding:.8rem .9rem;transition:transform .15s}
+.factura:nth-child(odd) .factura-hoja{transform:rotate(-.7deg)}
+.factura:nth-child(even) .factura-hoja{transform:rotate(.6deg)}
+.factura:hover .factura-hoja{border-color:var(--noche)}
+.factura-hoja>span{display:flex;justify-content:space-between;gap:.5rem;font-variant-numeric:tabular-nums}
+.factura-hoja i{font-style:normal;white-space:nowrap}
+.factura-total{border-top:1px solid var(--raya);margin-top:.3rem;padding-top:.3rem;font-weight:700}
+.factura input:checked+.factura-hoja{border-color:var(--noche);background:linear-gradient(to top right,transparent calc(50% - 2px),var(--noche) calc(50% - 1px),var(--noche) calc(50% + 1px),transparent calc(50% + 2px)) #dbeafe}
+.factura input:focus-visible+.factura-hoja{outline:3px solid var(--noche);outline-offset:3px}
+#reto-res{min-height:4.7em;margin-top:.9rem;font-weight:600}
+.programa{list-style:none;margin:1rem 0 2.25rem}
+.programa li{display:grid;grid-template-columns:4.2rem 1fr;gap:0 .9rem;padding:.6rem 0}
+.programa li::after{content:"";grid-column:2;height:4px;margin-top:.45rem;background:var(--cielo);width:calc(var(--m)*2%)}
+.programa b{color:var(--cielo)}
+.taller-pie{margin-top:2.5rem}
+.taller-pie span{max-width:32rem}
+.calma .factura-hoja{transition:none}
+@media (max-width:900px){.taller{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:460px){.facturas{gap:.7rem}.factura-hoja{padding:.65rem .55rem;font-size:.9rem}}
+.taller .lista li{border-color:#334155;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%2393c5fd' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M3 11l5 6 9-14'/%3E%3C/svg%3E")}

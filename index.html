@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automatizar tareas en tu pyme | Urdalia Consultoría</title>
+<meta name="description" content="Encontramos la tarea que más se repite en tu empresa y la automatizamos contigo. Medimos antes y después. Ourense y resto de Galicia.">
+<!-- Versión de muestra: quitar esta línea cuando estén los datos legales y se quiera aparecer en Google -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f172a">
+<meta property="og:title" content="Automatizar tareas en tu pyme | Urdalia Consultoría">
+<meta property="og:description" content="Encontramos la tarea que más se repite en tu empresa y la automatizamos contigo. Medimos antes y después. Ourense y resto de Galicia.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="ancho barra">
+    <a class="marca" href="#inicio"><img src="logo.svg" width="180" height="54" alt="Urdalia Consultoría, inicio"></a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#metodo">Cómo trabajamos</a>
+      <a href="newsletter.html">Newsletter</a>
+      <a href="#dudas">Dudas</a>
+      <a class="boton" href="#contacto">Contacta con nosotros</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section id="inicio" class="noche portada">
+  <div class="ancho portada-rejilla">
+    <div class="portada-texto">
+      <h1>¿Qué tarea se repite más en tu semana?</h1>
+      <p class="mano grande">empecemos por esa</p>
+      <p class="entrada">Ayudamos a pymes de Galicia a automatizar tareas y a llevar sus redes con ayuda de la inteligencia artificial. Medimos antes y después, y siempre revisa una persona.</p>
+      <p class="acciones"><a class="boton" href="#contacto">Cuéntanos tu tarea</a> <a class="enlace" href="#servicios">Ver qué hacemos</a></p>
+    </div>
+    <form class="papel hoja" id="hoja" aria-label="Contador de tareas repetidas">
+      <h2>Tu semana</h2>
+      <p>Cambia las tareas por las tuyas y pon un palito por cada vez que las haces.</p>
+      <ul>
+<li class="fila" data-veces="13">
+  <input class="tarea" type="text" value="Reclamar facturas" maxlength="40" aria-label="Nombre de la tarea">
+  <label class="min"><input type="number" min="1" max="240" value="6" inputmode="numeric"> min</label>
+  <div class="palitos" aria-hidden="true"></div>
+  <div class="mandos"><button type="button" class="menos" aria-label="Quitar un palito">Quitar</button><button type="button" class="mas" aria-label="Añadir un palito">Añadir</button></div>
+  <span class="oculto cuenta" aria-live="polite"></span>
+</li>
+<li class="fila" data-veces="10">
+  <input class="tarea" type="text" value="Contestar lo mismo" maxlength="40" aria-label="Nombre de la tarea">
+  <label class="min"><input type="number" min="1" max="240" value="4" inputmode="numeric"> min</label>
+  <div class="palitos" aria-hidden="true"></div>
+  <div class="mandos"><button type="button" class="menos" aria-label="Quitar un palito">Quitar</button><button type="button" class="mas" aria-label="Añadir un palito">Añadir</button></div>
+  <span class="oculto cuenta" aria-live="polite"></span>
+</li>
+<li class="fila" data-veces="4">
+  <input class="tarea" type="text" value="Pasar albaranes" maxlength="40" aria-label="Nombre de la tarea">
+  <label class="min"><input type="number" min="1" max="240" value="5" inputmode="numeric"> min</label>
+  <div class="palitos" aria-hidden="true"></div>
+  <div class="mandos"><button type="button" class="menos" aria-label="Quitar un palito">Quitar</button><button type="button" class="mas" aria-label="Añadir un palito">Añadir</button></div>
+  <span class="oculto cuenta" aria-live="polite"></span>
+</li>
+      </ul>
+      <div class="resultado" aria-live="polite"><p id="res-tarea"></p><p id="res-horas"></p></div>
+      <button type="submit" class="boton oscuro">Contaros esta tarea</button>
+      <p class="letra-pequena">Es el tiempo que ocupa hoy, no el que vas a ahorrar. Se calcula con cuatro semanas al mes.</p>
+    </form>
+  </div>
+</section>
+
+<section class="claro">
+  <div class="ancho">
+    <h2>¿Te suena alguna?</h2>
+    <p class="entrada">Son ejemplos de lo que se puede preparar en cada sector, no casos de clientes.</p>
+    <ul class="sectores">
+<li>
+  <div><h3>En la gestoría</h3><p class="frase">«¿Me mandas las facturas del trimestre? Es la tercera vez que te lo pido.»</p></div>
+  <p><strong>El sistema prepara</strong>Compara lo recibido con lo que toca y redacta el aviso a cada cliente.</p>
+  <p><strong>Tú decides</strong>Lees el aviso y lo envías, o no.</p>
+</li>
+<li>
+  <div><h3>En el almacén</h3><p class="frase">«El albarán dice 50 cajas y cuento 48.»</p></div>
+  <p><strong>El sistema prepara</strong>Coteja pedido, albarán y recuento, y señala lo que no cuadra.</p>
+  <p><strong>Tú decides</strong>Reclamas, aceptas o vuelves a contar.</p>
+</li>
+<li>
+  <div><h3>En el restaurante</h3><p class="frase">«¿Me confirmas la mesa de mañana?»</p></div>
+  <p><strong>El sistema prepara</strong>Deja listo el recordatorio y la lista de mesas sin confirmar.</p>
+  <p><strong>Tú decides</strong>Mantienes la reserva o liberas la mesa.</p>
+</li>
+<li>
+  <div><h3>En la casa rural</h3><p class="frase">«Publico en verano y luego desaparezco.»</p></div>
+  <p><strong>El sistema prepara</strong>Propone el mes de publicaciones y un borrador de cada una.</p>
+  <p><strong>Tú decides</strong>Cambias lo que quieras y apruebas lo que sale.</p>
+</li>
+    </ul>
+  </div>
+</section>
+
+<section class="noche" id="prueba">
+  <div class="ancho">
+    <h2>Cierre de trimestre sin perseguir a nadie</h2>
+    <p class="entrada">Pruébalo. Marca lo que ha llegado y mira cómo cambia el correo. El cliente es inventado.</p>
+    <div class="demo">
+      <div class="papel">
+        <h3>Documentos de Taller Inventado</h3>
+        <ul class="documentos" id="documentos">
+<li><label><input type="checkbox" value="Facturas emitidas" checked><span>Facturas emitidas</span></label></li>
+<li><label><input type="checkbox" value="Facturas recibidas"><span>Facturas recibidas</span></label></li>
+<li><label><input type="checkbox" value="Extracto del banco"><span>Extracto del banco</span></label></li>
+<li><label><input type="checkbox" value="Recibo del alquiler" checked><span>Recibo del alquiler</span></label></li>
+<li><label><input type="checkbox" value="Tickets de gastos"><span>Tickets de gastos</span></label></li>
+<li><label><input type="checkbox" value="Recibo del seguro" checked><span>Recibo del seguro</span></label></li>
+        </ul>
+        <p class="mano" id="falta" aria-live="polite"></p>
+      </div>
+      <div class="papel correo">
+        <h3>Aviso preparado</h3>
+        <pre id="correo"></pre>
+        <button type="button" class="boton oscuro" id="copiar-correo">Copiar el correo</button>
+        <span class="estado" role="status"></span>
+      </div>
+    </div>
+    <div class="regalo" id="regalo">
+      <div>
+        <h3>Llévate esta hoja para tus clientes</h3>
+        <p>Es un Excel gratuito, sin macros y sin inteligencia artificial. Marcas lo que ha llegado y te escribe el correo. Lo que apuntes se queda en tu ordenador.</p>
+      </div>
+      <a class="boton" href="Urdalia-que-documentos-faltan.xlsx" download>Descargar el Excel</a>
+    </div>
+  </div>
+</section>
+
+<section class="claro" id="servicios">
+  <div class="ancho">
+    <h2>Qué hacemos</h2>
+    <article class="servicio">
+      <div>
+        <h3>Automatizar tareas y procesos</h3>
+        <p>Miramos cómo trabajas, elegimos contigo una tarea y la dejamos preparada para que tu equipo solo tenga que revisarla.</p>
+        <ul class="lista">
+          <li>Reclamar documentos y facturas que faltan</li>
+          <li>Pasar facturas, albaranes o partes a un registro</li>
+          <li>Comparar pedidos, albaranes y presupuestos</li>
+          <li>Confirmar citas y reservas</li>
+          <li>Preparar respuestas a las preguntas de siempre</li>
+        </ul>
+        <p>Si te basta una plantilla o una función del programa que ya tienes, te lo decimos.</p>
+      </div>
+      <figure><video controls preload="none" playsinline poster="reel-tareas.jpg" width="360" height="640"><source src="reel-tareas.mp4" type="video/mp4"></video><figcaption>Cómo elegimos la tarea, en 58 segundos</figcaption></figure>
+    </article>
+    <article class="servicio invertido">
+      <div>
+        <h3>Redes sociales con ayuda de la IA</h3>
+        <p>Preparamos contigo el mes de publicaciones: qué contar, a quién y cada cuánto. No sale nada que no hayas leído.</p>
+        <ul class="lista">
+          <li>Ideas a partir de lo que ya haces cada día</li>
+          <li>Calendario con días fijos</li>
+          <li>Borradores en el tono de tu empresa</li>
+          <li>Adaptación de cada pieza a cada red</li>
+          <li>Lectura de los datos del mes</li>
+        </ul>
+        <p>Podemos empezar mirando juntos tus tres últimas publicaciones.</p>
+      </div>
+      <figure><video controls preload="none" playsinline poster="reel-redes.jpg" width="360" height="640"><source src="reel-redes.mp4" type="video/mp4"></video><figcaption>Qué puede contar tu negocio, en 50 segundos</figcaption></figure>
+    </article>
+  </div>
+</section>
+
+<section class="cielo" id="metodo">
+  <div class="ancho">
+    <h2>Empezamos por una sola tarea</h2>
+    <ol class="pasos">
+      <li><h3>Hablamos</h3><p>30 minutos, gratis. Miramos una tarea real y te decimos si tiene sentido seguir.</p></li>
+      <li><h3>Medimos</h3><p>Cuánto tiempo te lleva hoy, qué cuesta y qué riesgos tiene. El informe te sirve aunque no sigas.</p></li>
+      <li><h3>Probamos</h3><p>De cuatro a seis semanas, sin quitarte tu forma de trabajar y con tu equipo formado. El precio se cierra antes de empezar.</p></li>
+      <li><h3>Volvemos a medir</h3><p>Decides con los números delante. Si no te compensa, te lo decimos y paramos.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="claro">
+  <div class="ancho dos">
+    <div>
+      <h2>La última palabra es de tu equipo</h2>
+      <p class="entrada">La inteligencia artificial lee, ordena y prepara. También se equivoca, y por eso revisa una persona.</p>
+      <p class="firma" aria-hidden="true"><span>Revisado por:</span><svg viewBox="0 0 220 60" width="220" height="60"><path d="M10 44c10-22 20-34 24-30s-10 30-6 30 12-22 16-20-4 18 0 18 10-16 14-14-2 14 2 14 10-12 14-10 0 10 6 9c30-4 60-8 120-8M22 54c50-6 100-8 150-7"/></svg></p>
+    </div>
+    <div>
+      <h3>Lo que no hacemos</h3>
+      <ul class="lista noes">
+        <li>Enviar, pagar o publicar algo sin que alguien lo apruebe</li>
+        <li>Seleccionar o evaluar personal, ni decidir sobre personas</li>
+        <li>Usar un dato sin comprobar antes que se puede usar</li>
+        <li>Prometerte un porcentaje de ahorro antes de medir</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="noche">
+  <div class="ancho dos">
+    <div>
+      <h2>Newsletter</h2>
+      <p class="entrada">Una duda resuelta y una tarea menos, en tres minutos.</p>
+      <p>Ya puedes leer el primer número: cómo encontrar en una semana la tarea que conviene automatizar primero.</p>
+      <p class="acciones"><a class="boton" href="newsletter.html">Leer el número 1</a></p>
+    </div>
+    <div>
+      <h2>Instagram</h2>
+      <p class="entrada">Ejemplos cortos para reconocer lo que se repite en tu empresa.</p>
+      <p>Estamos empezando la cuenta. Síguenos y verás las primeras publicaciones.</p>
+      <p class="acciones"><a class="boton" href="https://www.instagram.com/urdalia_consultoria/" target="_blank" rel="noopener">Seguir a @urdalia_consultoria</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="claro" id="dudas">
+  <div class="ancho dos dudas">
+    <h2>Dudas habituales</h2>
+    <div>
+<details><summary>¿Cuánto cuesta?</summary><div><p>Depende de la tarea. La primera conversación es gratis y, antes de empezar una prueba, te damos un precio cerrado. En la cuenta incluimos la puesta en marcha, la cuota de las herramientas y el tiempo de revisar, para que veas si compensa.</p></div></details>
+<details><summary>¿Y si la IA se equivoca?</summary><div><p>Se equivoca. Por eso prepara y no decide: una persona de tu equipo revisa el resultado antes de enviarlo, pagarlo o publicarlo.</p></div></details>
+<details><summary>¿Qué pasa con los datos de mis clientes?</summary><div><p>Antes de usar un dato comprobamos que se puede usar, y lo dejamos por escrito contigo. Si la tarea incluye datos delicados, como los de salud, no empezamos por ahí: primero hay que consultar a un jurista.</p></div></details>
+<details><summary>¿Tengo que cambiar de programa?</summary><div><p>No es el punto de partida. Miramos primero lo que ya usas: el correo, las hojas de cálculo y tu programa de gestión.</p></div></details>
+<details><summary>¿Cuándo no compensa automatizar?</summary><div><p>Cuando la tarea sale pocas veces al mes, cambia cada vez o nadie puede comprobar el resultado. A veces basta con una plantilla.</p></div></details>
+<details><summary>¿Trabajáis fuera de Ourense?</summary><div><p>Empezamos por la provincia de Ourense. En el resto de Galicia lo vemos caso a caso.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="cielo" id="contacto">
+  <div class="ancho dos">
+    <div>
+      <h2>Contacta con nosotros</h2>
+      <p class="entrada">Cuéntanos qué tarea te quitarías de encima. Te diremos si se puede automatizar, si te compensa o si lo resuelves con una plantilla.</p>
+      <p class="mail"><a href="mailto:urdalia71@gmail.com">urdalia71@gmail.com</a></p>
+      <p><a href="https://www.instagram.com/urdalia_consultoria/" target="_blank" rel="noopener">También en Instagram, @urdalia_consultoria</a></p>
+    </div>
+    <form class="papel formulario" id="formulario" novalidate>
+      <label for="f-tarea">¿Qué tarea se repite?</label>
+      <textarea id="f-tarea" rows="3" required aria-describedby="f-error"></textarea>
+      <p class="error" id="f-error" role="alert"></p>
+      <label for="f-veces">¿Cuántas veces por semana?</label>
+      <input id="f-veces" type="text" maxlength="60">
+      <label for="f-contacto">¿Cómo te contestamos?</label>
+      <input id="f-contacto" type="text" maxlength="120" placeholder="Correo o teléfono" autocomplete="email">
+      <button class="boton oscuro" type="submit">Preparar el correo</button>
+      <div class="salida" id="salida" hidden>
+        <p>Se abrirá tu programa de correo con el mensaje escrito. Falta que lo envíes tú. ¿No se ha abierto?</p>
+        <p class="acciones"><a class="enlace" id="gmail" target="_blank" rel="noopener" href="#">Abrirlo en Gmail</a> <button type="button" class="enlace" id="copiar-mensaje">Copiar el mensaje</button> <span class="estado" role="status"></span></p>
+      </div>
+      <p class="letra-pequena">No incluyas datos de tus clientes. Esta web no guarda lo que escribes. <a href="privacidad.html">Cómo tratamos tu correo</a>.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer class="pie">
+  <div class="ancho pie-rejilla">
+    <div>
+      <img src="logo.svg" width="200" height="60" alt="Urdalia Consultoría">
+      <p>Automatización de procesos y comunicación en redes para pymes. Ourense, Galicia.</p>
+    </div>
+    <ul>
+      <li><a href="mailto:urdalia71@gmail.com">urdalia71@gmail.com</a></li>
+      <li><a href="https://www.instagram.com/urdalia_consultoria/" target="_blank" rel="noopener">Instagram: @urdalia_consultoria</a></li>
+      <li><a href="newsletter.html">Newsletter</a></li>
+    </ul>
+    <ul>
+      <li><a href="aviso-legal.html">Aviso legal</a></li>
+      <li><a href="privacidad.html">Privacidad</a></li>
+    </ul>
+  </div>
+  <p class="ancho nota-pie">Versión de muestra. Esta web no usa cookies ni rastrea a quien la visita.</p>
+</footer>
+<script src="web.js"></script>
+</body>
+</html>
